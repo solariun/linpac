@@ -1,0 +1,14 @@
+Begin4
+Title:       	linpac
+Version:	0.28
+Entered-date:	01 Feb 21
+Description:	Terminal for packet radio with mail client
+Keywords:	AX.25 packet radio terminal
+Author:		linpac@trinnet.net (David Ranch)
+Maintained-by:	linpac@trinnet.net (David Ranch)
+Primary-site:	http://linpac.sourceforge.net
+Alternate-site:
+Original-site:
+Platforms:
+Copying-policy:	GPL
+End

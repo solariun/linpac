@@ -1,0 +1,5 @@
+#!/bin/bash
+HCOUNT=20
+echo "`mheard | wc --lines` mheard hosts since `mheard -ds | awk '{print $6}' | sort | head --lines=1` - last $HCOUNT hosts sorted by most recent"
+HCOUNT=$((HCOUNT+1))
+mheard | tail --lines=$HCOUNT
